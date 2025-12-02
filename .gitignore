@@ -1,0 +1,3 @@
+# Add this line to .gitignore to exclude cache files
+cache/
+*.parquet
